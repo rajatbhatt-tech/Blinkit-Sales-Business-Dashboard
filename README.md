@@ -2,9 +2,24 @@
 
 ## 📌 Project Overview
 This project focuses on analyzing Blinkit's business performance using Power BI and SQL.  
-The dashboard provides insights into revenue trends, customer spending behavior, top-performing categories, and payment preferences.
+The dashboard provides insights into revenue trends, customer spending behavior, top-performing product categories, payment preferences, and overall business performance.
 
-It was designed to simulate a real-world business analytics reporting dashboard used by management teams for decision-making.
+The goal of this project was to simulate a real-world business analytics dashboard used by management teams for decision-making and performance tracking.
+
+---
+
+# 📁 Dataset Information
+The dataset used in this project was sourced from Kaggle and contains Blinkit sales, customer orders, payment methods, ratings, and category-level business data for analytics and visualization purposes.
+
+---
+
+# 🌐 Data Source
+Kaggle Dataset
+
+---
+
+# 🛠 Data Preparation
+The raw dataset was explored, cleaned, and analyzed using SQL to understand key business metrics and insights before creating visualizations in Power BI.
 
 ---
 
@@ -32,7 +47,7 @@ It was designed to simulate a real-world business analytics reporting dashboard 
 - Payment Method Distribution
 - Interactive Slicers
 - Business Insights Section
-- Clean Executive Dashboard Design
+- Executive Dashboard Design
 
 ---
 
@@ -41,6 +56,7 @@ It was designed to simulate a real-world business analytics reporting dashboard 
 - **Dairy & Bread** emerged as the top revenue-generating category.
 - **UPI and Card** were the most preferred payment methods.
 - Average Order Value reached **2.23K**, indicating strong customer spending behavior.
+- Customer ratings highlighted opportunities for improving service quality.
 
 ---
 
@@ -54,11 +70,6 @@ The main objective of this dashboard is to:
 
 ---
 
-# 📷 Dashboard Preview
-(Add your dashboard PDF or screenshot here)
-
----
-
 # 💡 Skills Demonstrated
 - Business Analytics
 - Dashboard Storytelling
@@ -66,6 +77,7 @@ The main objective of this dashboard is to:
 - SQL-based Data Analysis
 - Data Visualization
 - Business Insight Generation
+- Interactive Dashboard Design
 
 ---
 
@@ -77,8 +89,10 @@ The main objective of this dashboard is to:
 
 ---
 
+
 # 👨‍💻 Author
 **Rajat Bhatt**  
 Power BI | SQL | Data Analytics Enthusiast
+# 📷 Dashboard Preview
 <img width="1461" height="858" alt="Screenshot 2026-05-22 072934" src="https://github.com/user-attachments/assets/e5832bcb-2a58-4497-958f-6489b41f7d5f" />
 
